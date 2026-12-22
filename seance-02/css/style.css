@@ -1,0 +1,30 @@
+:root {
+  --itu-blue: #222e76;
+  --itu-green: #76b729;
+  --bs-primary: #222e76;
+  --bs-primary-rgb: 34, 46, 118;
+  --bs-link-color: #222e76;
+  --bs-link-hover-color: #18215c;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--itu-blue);
+  --bs-btn-border-color: var(--itu-blue);
+  --bs-btn-hover-bg: #18215c;
+  --bs-btn-hover-border-color: #18215c;
+  --bs-btn-active-bg: #151d53;
+  --bs-btn-active-border-color: #151d53;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--itu-blue);
+  --bs-btn-border-color: var(--itu-blue);
+  --bs-btn-hover-bg: var(--itu-blue);
+  --bs-btn-hover-border-color: var(--itu-blue);
+  --bs-btn-active-bg: var(--itu-blue);
+  --bs-btn-active-border-color: var(--itu-blue);
+}
+
+.text-primary {
+  color: var(--itu-blue) !important;
+}
