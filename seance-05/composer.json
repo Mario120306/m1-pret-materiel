@@ -1,0 +1,17 @@
+{
+    "name": "etu/pret-materiel",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ranaivomario",
+            "email": "ranaivomario21@gmail.com"
+        }
+    ],
+    "require": {
+        "flightphp/core": "^3.19"
+    }
+}
